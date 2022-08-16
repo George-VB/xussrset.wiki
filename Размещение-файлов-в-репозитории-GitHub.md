@@ -1,23 +1,36 @@
 # Верхний уровень
 [docs](https://github.com/George-VB/xussrset/tree/main/docs) readme, changelog, таблицы и схемы, описывающие создаваемый сет 
+
 [lang](https://github.com/George-VB/xussrset/tree/main/lang) языковые файлы
+
 [src](https://github.com/George-VB/xussrset/tree/main/src) исходный код сета
+
 [xussr.pnml](https://github.com/George-VB/xussrset/blob/main/xussr.pnml) файл, содержащий список файлов, образующих исходный код сета
 
 # Папка src
 ## Папки
 [addon](https://github.com/George-VB/xussrset/tree/main/src/addon) Файлы xUSSR Railway Set add-on (ПС, который не использовался в xUSSR)
+
 [align](https://github.com/George-VB/xussrset/tree/main/src/align) Файлы шаблонов
+
 [coach](https://github.com/George-VB/xussrset/tree/main/src/coach) Файлы пассажирских вагонов
+
 [diesel](https://github.com/George-VB/xussrset/tree/main/src/diesel) Файлы тепловозов
+
 [dmu](https://github.com/George-VB/xussrset/tree/main/src/dmu) Файлы ДМВПС
+
 [dummy](https://github.com/George-VB/xussrset/tree/main/src/dummy) Служебные файлы
+
 [electric](https://github.com/George-VB/xussrset/tree/main/src/electric) Файлы электровозов
+
 [emu](https://github.com/George-VB/xussrset/tree/main/src/emu) Файлы ЭМВПС
+
 [freight](https://github.com/George-VB/xussrset/tree/main/src/freight) Файлы грузовых вагонов и грузов
+
 [rails](https://github.com/George-VB/xussrset/tree/main/src/rails) Файлы xUSSR Rails Set (рельсы и контактная сеть)
+
 [steam](https://github.com/George-VB/xussrset/tree/main/src/steam) Файлы паровозов
-## файлы
+## Файлы
 ### Общие файлы
 [header.pnml](https://github.com/George-VB/xussrset/blob/main/src/header.pnml) Заголовочный файл
 [check.pnml](https://github.com/George-VB/xussrset/blob/main/src/check.pnml) Проверка настроек 
