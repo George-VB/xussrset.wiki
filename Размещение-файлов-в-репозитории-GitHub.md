@@ -13,7 +13,7 @@
 
 [align](https://github.com/George-VB/xussrset/tree/main/src/align) Файлы шаблонов
 
-[coach](https://github.com/George-VB/xussrset/tree/main/src/coach) Файлы пассажирских вагонов
+[cars](https://github.com/George-VB/xussrset/tree/main/src/cars) Файлы пассажирских вагонов, багажных и почтовых вагонов
 
 [diesel](https://github.com/George-VB/xussrset/tree/main/src/diesel) Файлы тепловозов
 
@@ -25,7 +25,7 @@
 
 [emu](https://github.com/George-VB/xussrset/tree/main/src/emu) Файлы ЭМВПС
 
-[freight](https://github.com/George-VB/xussrset/tree/main/src/freight) Файлы грузовых вагонов и грузов
+[wagons](https://github.com/George-VB/xussrset/tree/main/src/wagons) Файлы грузовых вагонов и грузов
 
 [rails](https://github.com/George-VB/xussrset/tree/main/src/rails) Файлы xUSSR Rails Set (рельсы и контактная сеть)
 
